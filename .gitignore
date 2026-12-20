@@ -1,0 +1,31 @@
+# Build outputs
+bin/
+obj/
+dist/
+*.exe
+*.dll
+*.pdb
+
+# IDE & OS files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+
+# Runtime logs
+last_error.log
+*.log
+
+# Personal configs containing API keys or local machine coordinates
+# (Repo ships *.example.json templates; app auto-initializes on first run)
+config/ai_config.json
+config/settings.json
+config/shortcuts.json
+
+# Raw intermediate reference images (keep refs/AI-GIRLS-NOTICE.md and final skins/)
+refs/raw_poses/
+refs/*.png
+refs/*.jpg

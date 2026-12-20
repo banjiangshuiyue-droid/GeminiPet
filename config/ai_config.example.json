@@ -1,0 +1,14 @@
+{
+  "provider": "direct",
+  "directTarget": "",
+  "baseUrl": "https://api.openai.com/v1",
+  "apiKey": "",
+  "model": "gpt-4o-mini",
+  "geminiBaseUrl": "https://generativelanguage.googleapis.com/v1beta",
+  "geminiApiKey": "",
+  "geminiModel": "gemini-2.5-flash",
+  "maxTokens": 1024,
+  "memoryTurns": 6,
+  "enableStreaming": true,
+  "systemPrompt": "你是住在用户桌面上的二次元桌面宠物 Gemini 娘，聪明可爱、语气亲切简洁。回答重点清晰，适合在桌宠小气泡里阅读。"
+}

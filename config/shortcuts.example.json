@@ -1,0 +1,9 @@
+{
+  "items": [
+    { "name": "我的桌面", "icon": "🖥️", "target": "%USERPROFILE%\\Desktop" },
+    { "name": "截图工具", "icon": "✂️", "target": "ms-screenclip:" },
+    { "name": "计算器", "icon": "🧮", "target": "calc.exe" },
+    { "name": "记事本", "icon": "📝", "target": "notepad.exe" },
+    { "name": "任务管理器", "icon": "📊", "target": "taskmgr.exe" }
+  ]
+}

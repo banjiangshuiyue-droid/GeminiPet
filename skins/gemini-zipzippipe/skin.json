@@ -1,0 +1,20 @@
+{
+  "id": "gemini-zipzippipe",
+  "name": "Gemini 娘 (ZipZipPipe)",
+  "author": "ZipZipPipe (ai-girls)",
+  "icon": "icon.ico",
+  "poses": {
+    "idle": "idle.png",
+    "happy": "happy.png",
+    "drag": "drag.png",
+    "sleep": "sleep.png",
+    "sit_edge": "sit_edge.png",
+    "peek_side": "peek_side.png",
+    "work_hard": "work_hard.png",
+    "music_vibe": "music_vibe.png",
+    "think_ai": "work_hard.png",
+    "back_view": "idle.png",
+    "walk_1": "idle.png",
+    "walk_2": "happy.png"
+  }
+}
